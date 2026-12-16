@@ -9,7 +9,7 @@ A simple and beginner-friendly HTML project that collects patient information be
 - Patient name input
 - Age input
 - Gender selection (Radio Buttons)
-- Visit type selection (Checkboxes)
+- Visit type selection (Radio Buttons, only one can be picked)
   - First Visit
   - Follow-up
   - Check-up
@@ -30,8 +30,7 @@ A simple and beginner-friendly HTML project that collects patient information be
 ```
 Doctor-Visit-Form/
 │
-├── index.html
-├── submit form.html
+├── FORM.html
 └── README.md
 ```
 
@@ -42,7 +41,6 @@ This project was created to practice:
 - HTML Forms
 - Labels and Inputs
 - Radio Buttons
-- Checkboxes
 - Textareas
 - Date and Time Inputs
 - Form Validation using `required`
@@ -51,7 +49,7 @@ This project was created to practice:
 ## 🚀 How to Run
 
 1. Download or clone this repository.
-2. Open `index.html` in any web browser.
+2. Open `FORM.html` in any web browser.
 3. Fill out the form.
 4. Click **Submit**.
 
