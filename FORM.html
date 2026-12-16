@@ -17,14 +17,16 @@
           <br><br>
           <!-- a label can only point to one input, so the group title is plain text -->
           <span>Gender:</span>
-          <input type="radio" id="male" name="gender" value="Male">
+          <!-- required on one radio button makes the whole group required -->
+          <input type="radio" id="male" name="gender" value="Male" required>
           <label for="male">Male</label>
           <input type="radio" id="female" name="gender" value="Female">
           <label for="female">Female</label>
 
             <br><br>
           <!-- radio buttons with the same name, so only one visit type can be picked -->
-          <input type ="radio" id="visit1" name="visit" value="First Visit">
+          <!-- required here means one visit type must be picked -->
+          <input type ="radio" id="visit1" name="visit" value="First Visit" required>
           <label for="visit1">First Visit</label>   
           <input type ="radio" id="visit2" name="visit" value="Follow-up">
           <label for="visit2">Follow-up </label>
