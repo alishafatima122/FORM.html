@@ -5,7 +5,7 @@
     </head>
     <body>
         <h1>Doctor's Visit Form</h1>
-        <form action="submit form.html" method="post">
+        <form method="post">
           <label for="name">Name:</label>
           <input type="text" name="name" id="name" required>
 
@@ -21,11 +21,12 @@
           <label for="female">Female</label>
 
             <br><br>
-          <input type ="checkbox" id="visit1" name="visit1" value="Visit 1">
+          <!-- radio buttons with the same name, so only one visit type can be picked -->
+          <input type ="radio" id="visit1" name="visit" value="First Visit">
           <label for="visit1">First Visit</label>   
-          <input type ="checkbox" id="visit2" name="visit2" value="Visit 2">
+          <input type ="radio" id="visit2" name="visit" value="Follow-up">
           <label for="visit2">Follow-up </label>
-          <input type ="checkbox" id="visit3" name="visit3" value="Visit 3">
+          <input type ="radio" id="visit3" name="visit" value="Check up">
           <label for="visit3">Check up</label>
 
             <br>    
